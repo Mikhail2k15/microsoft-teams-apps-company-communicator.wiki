@@ -1,7 +1,7 @@
 # View analytics with Power BI
 ## Prerequisites
 * [Install Power BI Desktop](https://powerbi.microsoft.com/desktop/)
-* [Download the Power BI template](https://testtest.pbit)
+* [Download the Power BI template](https://github.com/Mikhail2k15/microsoft-teams-apps-company-communicator/blob/main/Wiki/PowerBI/CompanyCommunicatorInsightsTemplate.pbit)
 
 ### Get your Application Insights ID and Key
 1. Log in to the [Azure Portal](https://portal.azure.com/).
