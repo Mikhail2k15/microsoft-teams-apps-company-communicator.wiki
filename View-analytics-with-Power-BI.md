@@ -1,4 +1,5 @@
-### Prerequisites
+# View analytics with Power BI
+## Prerequisites
 * [Install Power BI Desktop](https://powerbi.microsoft.com/desktop/)
 * [Download the Power BI template](https://testtest.pbit)
 
@@ -14,7 +15,7 @@
 1. In the sidebar, navigate to Settings> Configuration on the sidebar.
 1. Copy the **Name** and **Account Key** values for the next steps.
 
-### Open Power BI Template and provide the data sources connection settings
+## Open Power BI Template and provide the data sources connection settings
 1. Open the Power BI Template and paste your AppInsightsId and click **Edit**
 ![](https://github.com/Mikhail2k15/microsoft-teams-apps-company-communicator/blob/main/Wiki/PowerBI/CCPowerBIAppInsightsEdit1.png)
 2. Click **Edit Credentials**, select **Basic** authentication and provide your AppInsightsApiKey for **User name**
@@ -27,7 +28,8 @@
 ![](https://github.com/Mikhail2k15/microsoft-teams-apps-company-communicator/blob/main/Wiki/PowerBI/CCPowerBIStorageAccountEditPermissions.png)
 7. Edit -> Account Key
 ![](https://github.com/Mikhail2k15/microsoft-teams-apps-company-communicator/blob/main/Wiki/PowerBI/CCPowerBIStorageAccountAccountKey.png)
-
+8. Hit **Refresh** to get all data from your instance of Company Communicator
+![](https://github.com/Mikhail2k15/microsoft-teams-apps-company-communicator/blob/main/Wiki/PowerBI/CCPowerBIRefresh.png)
 
 
 
